@@ -1,4 +1,4 @@
-# ☕ Kedai Kopi Senja
+# ☕ Kedai - salsabilafajri
 
 Aplikasi Sistem Kasir Kedai Kopi Senja berbasis Web menggunakan PHP dan MySQL.
 
